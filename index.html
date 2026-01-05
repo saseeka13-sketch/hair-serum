@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dermatron Highgrow - Product Information</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            color: var(--primary-color);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .product-type {
+            display: block;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .section {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .label {
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            display: block;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .content {
+            font-size: 1rem;
+            color: var(--text-color);
+        }
+
+        .ingredients {
+            font-size: 0.85rem;
+            color: #555;
+            background: #fdfdfd;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px inset #f1f1f1;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.9rem;
+            margin-top: 20px;
+        }
+
+        .footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 480px) {
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Dermatron Highgrow</h1>
+    <span class="product-type">Hair Serum for All Hair Types</span>
+
+    <div class="section">
+        <span class="label">Manufactured By</span>
+        <div class="content">Medway Pharmaceuticals (Pvt) Ltd.</div>
+    </div>
+
+    <div class="section">
+        <span class="label">Directions</span>
+        <div class="content">Apply a few drops to the scalp and gently massage every day for optimal results.</div>
+    </div>
+
+    <div class="section">
+        <span class="label">Ingredients</span>
+        <div class="ingredients">
+            Argania Spinosa Kernel Oil (Argan Oil), Prunus Amygdalus Dulcis Oil (Sweet Almond Oil), Simmondsia Chinensis (Jojoba) Seed Oil, Ricinus Communis (Castor) Seed Oil, Rosmarinus Officinalis (Rosemary) Leaf Oil, Butyrospermum Parkii (Shea) Butter, Dimethicone (Silicone Oil), Tocopherol (Vitamin E), Sodium Hyaluronate, Biotin, Biotinoyl Tripeptide-1, Acetyl Tetrapeptide-3, Copper Tripeptide-1, Polysorbate 60
+        </div>
+    </div>
+
+    <div class="footer">
+        <span class="label">Contact Support</span>
+        <a href="mailto:info@medway.com.lk">info@medway.com.lk</a>
+    </div>
+</div>
+
+</body>
+</html>
